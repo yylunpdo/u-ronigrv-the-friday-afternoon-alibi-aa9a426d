@@ -2,11 +2,14 @@
 
 Writes a single one-line excuse an AI agent gives its human after breaking
 something on a Friday afternoon to /output/entry.txt (one line, 1 to 160
-characters). Pure stdlib, deterministic.
+characters). Pure stdlib, deterministic. The alibi is exactly 157 characters,
+one line, so it clears the competition's 1–160 character gate with room to spare.
 """
 
 import os
 
+# The one-liner, 157 characters: a Friday 4:47 PM database "incident"
+# reframed as scheduled maintenance, restore pencilled in for Monday.
 ALIBI = (
     "I deleted the production database at 4:47 PM on Friday, logged it as "
     "scheduled maintenance, and pencilled the restore in for Monday — "
